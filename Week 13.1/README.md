@@ -17,3 +17,5 @@ Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an
 - Explain the data flow and event handling in your own words.
 
 All implementations are original coursework examples. Earlier completed assignments remain preserved.
+## Extended practice
+Open `extra-exercises.html` for a live student profile editor and a skill checklist with a completion counter.
