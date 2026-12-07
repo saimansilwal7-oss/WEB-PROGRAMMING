@@ -1,18 +1,20 @@
-# Week 13.2 — Client-side routing and course catalog
+# Week 13.2 — React Router course catalog
 
-The browser demo in `index.html` demonstrates home, catalog, course-detail, about, and not-found routes using the URL hash. This allows the demo to run directly on static GitHub Pages.
+## Static overview
+Open `index.html` for a static-host-friendly overview and route demonstration.
 
-## React Router source
-`react-router-source.jsx` contains a React Router v6 example using `BrowserRouter`, `Routes`, `Route`, `Link`, and `useParams`.
+## Complete React Router project
+The runnable Vite project is in `react-router-app/`.
+1. Open a terminal in that folder.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Run `npm run build` to create a production build.
 
-## Run the React Router example in a React project
-1. Create or open a React project.
-2. Install dependencies: `npm install react-router-dom`.
-3. Copy `react-router-source.jsx` into the app and import it from the entry point.
-4. Start the React development server with the project's start script.
+## Routes
+- `/` — home
+- `/courses` — catalog
+- `/courses/:courseId` — dynamic course detail using useParams
+- `/about` — about page
+- `*` — not-found route
 
-## Concepts demonstrated
-- Route matching and nested URL parameters
-- Link navigation without full-page reloads
-- Data lookup using a route parameter
-- A fallback route for unknown paths
+HashRouter is used so the application works on static hosting without server rewrite rules. The JSX example in `react-router-source.jsx` is a concise reference; the Vite project is the full implementation.
