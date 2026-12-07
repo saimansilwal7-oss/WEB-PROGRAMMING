@@ -1,22 +1,26 @@
-# Week 14.2 — Node.js HTTP server and grade calculator
+# Week 14.2 — Node.js HTTP server and file processing
 
-This week includes a browser-based weighted grade calculator and a separate Node.js HTTP server that reads student data from a JSON file.
+## Files
+- `server.js`: built-in HTTP server with GET /, /time, /health and /data routes, 404 handling and method validation.
+- `students.json`: sample student score data.
+- `grades.js`: validates scores, calculates averages and letter grades, writes `grades.json`, and prints a table.
+- `list-files.js`: asynchronously lists regular files and sizes.
+- `grade-calculator.html`: browser-based weighted grade calculator.
+- `practice-exercises.html`: explanations of file I/O, CommonJS exports, status codes and server testing.
+- `index.html`: interactive overview and route response preview.
 
-## Browser exercise
-Open `index.html` in a modern browser and test the weighted grade calculator and route-response preview.
+## Run locally (Node.js 18+)
+```bash
+npm start
+npm run grades
+npm run list
+```
+In another terminal, test the server:
+```bash
+curl http://localhost:3000/health
+curl http://localhost:3000/time
+curl http://localhost:3000/data
+curl http://localhost:3000/unknown
+```
 
-## Run the Node.js server
-1. Install Node.js 18 or newer.
-2. Open a terminal in this folder.
-3. Run `npm start` (or `node server.js`).
-4. Visit `http://localhost:3000/`.
-
-## Routes
-- `GET /` — welcome text
-- `GET /time` — current ISO timestamp as JSON
-- `GET /health` — JSON health status
-- `GET /data` — reads and returns `students.json`
-- Unknown route — JSON 404 response
-- Non-GET request — 405 response
-
-The server runs locally; GitHub Pages can host the browser demo but cannot execute this Node.js process.
+The server uses only Node.js built-in modules; no npm packages are required.
