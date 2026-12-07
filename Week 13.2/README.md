@@ -18,3 +18,6 @@ The runnable Vite project is in `react-router-app/`.
 - `*` — not-found route
 
 HashRouter is used so the application works on static hosting without server rewrite rules. The JSX example in `react-router-source.jsx` is a concise reference; the Vite project is the full implementation.
+
+## Practice
+`practice-exercises.html` explains client-side navigation, Link vs anchor, route parameters, fallback routes, and why HashRouter is suitable for static hosting.
