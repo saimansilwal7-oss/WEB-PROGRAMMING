@@ -1,19 +1,12 @@
-# Week 11.2 — Conditional UI, product cards and course catalog
+# Week 11.2 — React conditional rendering, props and lists
 
-Demonstrates conditional rendering, data-driven reusable cards, category filtering, search, and empty states.
+## Exercises
+- `conditional-rendering.html`: sign-in state, conditional alerts, guest and dashboard views.
+- `product-cards.html`: reusable ProductCard and rating components using props, stable keys and stock states.
+- `course-catalog.html`: searchable/filterable course cards, selected-course state and computed credit total.
 
 ## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+Open each HTML file in a modern browser with an internet connection (React 18 and Babel are loaded from public CDNs).
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-
-
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
+## Concepts
+Conditional rendering with && and ternaries, component composition, props, list rendering, keys, controlled inputs and derived state.
