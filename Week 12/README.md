@@ -1,19 +1,12 @@
-# Week 12 — State, dynamic lists and shared counters
+# Week 12 — React state, lists and lifting state up
 
-Demonstrates state changes, show/hide behavior, add/remove list actions, and shared counter state.
+## Exercises
+- `visibility-toggle.html`: show/hide content with useState.
+- `task-manager.html`: add, complete and remove tasks from a state-driven list.
+- `shared-counters.html`: parent-owned state shared by two child counter components.
 
 ## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+Open each HTML file in a modern browser with an internet connection (React 18 and Babel are loaded from public CDNs).
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-
-
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
+## Concepts
+useState, event handlers, immutable array updates, conditional rendering, stable keys, derived totals, and lifting state to a common parent.
