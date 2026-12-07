@@ -1,19 +1,18 @@
 # Week 13.2 — Client-side routing and course catalog
 
-Demonstrates home, catalog, detail, about, and fallback routes. The React Router source example is in react-router-source.jsx.
+The browser demo in `index.html` demonstrates home, catalog, course-detail, about, and not-found routes using the URL hash. This allows the demo to run directly on static GitHub Pages.
 
-## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+## React Router source
+`react-router-source.jsx` contains a React Router v6 example using `BrowserRouter`, `Routes`, `Route`, `Link`, and `useParams`.
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-- `react-router-source.jsx` — React Router v6 implementation outline.
+## Run the React Router example in a React project
+1. Create or open a React project.
+2. Install dependencies: `npm install react-router-dom`.
+3. Copy `react-router-source.jsx` into the app and import it from the entry point.
+4. Start the React development server with the project's start script.
 
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
+## Concepts demonstrated
+- Route matching and nested URL parameters
+- Link navigation without full-page reloads
+- Data lookup using a route parameter
+- A fallback route for unknown paths
