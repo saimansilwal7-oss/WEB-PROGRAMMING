@@ -1,19 +1,12 @@
-# Week 14.1 — Fetch APIs and GitHub repository explorer
+# Week 14.1 — Fetch API and GitHub repository explorer
 
-Demonstrates public API search, query encoding, JSON parsing, safe rendering, loading, empty, and error states.
+## Exercises
+- `github-repository-explorer.html`: React app fetching a GitHub user and repositories, with loading, error, profile, stats, language filtering and sorting.
+- `fetch-api-exercises.html`: Fetch API, useEffect, error handling, URL encoding, cancellation and safe rendering explanations.
+- `index.html`: compact fetch-based repository search demonstration.
 
 ## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+Open the HTML files in a modern browser with an internet connection. GitHub's unauthenticated API has rate limits; retry after waiting if a rate-limit message appears.
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-
-
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
+## Concepts
+fetch, async/await, response.ok, JSON parsing, AbortController, loading/error/empty states, query encoding and safe rendering of remote data.
