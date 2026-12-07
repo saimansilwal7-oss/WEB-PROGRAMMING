@@ -13,12 +13,15 @@ This folder records the Week 10.2 deployment assignment for the portfolio create
 - JavaScript interaction: theme toggle
 - Meaningful alternative text for images
 - Accessibility and color-contrast improvements
-- Lighthouse Accessibility score: **100/100** in the supplied PageSpeed report
+- Lighthouse Accessibility score: 100/100 in the supplied PageSpeed report
 
-## Lighthouse evidence
-All three Lighthouse screenshots have been uploaded to the [`Screenshots`](./Screenshots/) folder:
-1. `Overall-Scores.png` — overall Lighthouse category scores
+## Evidence status
+The `Screenshots/` directory exists, but it is currently empty in this repository. I have not inserted generated or reconstructed screenshots because evidence must come from a real Lighthouse/PageSpeed run.
+
+Before final submission, add genuine captures:
+1. `Overall-Scores.png` — Lighthouse category scores
 2. `Performance-Metrics.png` — performance metrics
 3. `Accessibility-Evidence.png` — accessibility audit evidence
 
+## Notes
 The portfolio source and live deployment remain in the separate `portfolio` repository. This folder keeps the Week 10.2 submission record alongside the other weekly assignments.
