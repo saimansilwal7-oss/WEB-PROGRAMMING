@@ -1,21 +1,14 @@
-# Week 12.2 — Effects, timers and remote data
+# Week 12.2 — React effects, timers and remote data
 
-Demonstrates document title synchronization, timer lifecycle controls, and asynchronous API fetching with loading and error feedback.
+## Exercises
+- `page-title-sync.html`: synchronize document.title and restore it in effect cleanup.
+- `react-stopwatch.html`: interval setup and cleanup with useEffect.
+- `user-profile-fetch.html`: asynchronous fetch with loading/error states and AbortController cleanup.
+- `counter-with-history.html`: record the last five values and undo the latest action.
+- `extra-exercises.html`: GitHub lookup, weather lookup and additional counter history practice.
 
 ## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+Open each HTML file in a modern browser. API examples require an internet connection; public APIs may enforce rate limits.
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-
-
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
-## Extended practice
-Open `extra-exercises.html` for GitHub user lookup, a city weather dashboard using Open-Meteo, and a counter history list.
+## Concepts
+useEffect dependencies, cleanup functions, asynchronous requests, AbortController, loading/error/success states, and effect-driven synchronization.
