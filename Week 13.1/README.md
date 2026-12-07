@@ -1,21 +1,14 @@
-# Week 13.1 — Multi-step forms and validation
+# Week 13.1 — React forms and validation
 
-Demonstrates native form validation, multi-step progression, live character counting, and feedback summaries.
+## Exercises
+- `react-registration-wizard.html`: multi-step controlled form, step validation, progress, review and submit state.
+- `controlled-profile-editor.html`: controlled inputs and a live profile preview.
+- `skill-checklist.html`: checkbox state and derived completion percentage.
+- `extra-exercises.html`: additional profile preview, character count and checklist practice.
+- `index.html`: combined registration and validation demonstration.
 
 ## Run
-Open `index.html` in a modern browser. The Week 14.1 GitHub API demo requires an internet connection and is subject to public API rate limits.
+Open the HTML files in a modern browser with an internet connection (React 18 and Babel are loaded from public CDNs).
 
-## Files
-- `index.html` — interactive, responsive practical assignment.
-
-
-
-## Learning outcomes
-- Use semantic HTML and responsive CSS.
-- Implement the required interactions with clear feedback.
-- Test keyboard interaction and narrow mobile widths.
-- Explain the data flow and event handling in your own words.
-
-All implementations are original coursework examples. Earlier completed assignments remain preserved.
-## Extended practice
-Open `extra-exercises.html` for a live student profile editor and a skill checklist with a completion counter.
+## Concepts
+Controlled components, form validation, conditional steps, input constraints, live character count, checkbox groups and derived state.
