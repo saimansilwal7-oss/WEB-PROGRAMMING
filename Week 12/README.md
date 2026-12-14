@@ -1,4 +1,4 @@
-# Week 12 — React state, lists and lifting state up
+# Week 12.1 — React state, lists and lifting state up
 
 ## Exercises
 - `visibility-toggle.html`: show/hide content with useState.
