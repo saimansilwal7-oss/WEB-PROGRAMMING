@@ -17,7 +17,7 @@ Coursework archive for Web Programming. The repository keeps the earlier exercis
 | 9.1–9.2 | [Week 9.1](./Week%209.1/) · [Week 9.2](./Week%209.2/) | Accessibility and performance audits |
 | 10.1–10.2 | [Week 10.1](./Week%2010.1/) · [Week 10.2](./Week%2010.2/) | Git/GitHub, portfolio deployment, Lighthouse evidence |
 | 11.1–11.2 | [Week 11.1](./Week%2011.1/) · [Week 11.2](./Week%2011.2/) | React components, conditional rendering, catalog UI |
-| 12–12.2 | [Week 12](./Week%2012/) · [Week 12.2](./Week%2012.2/) | State, lists, effects, timers, API data |
+| 12.1–12.2 | [Week 12.1](./Week%2012/) · [Week 12.2](./Week%2012.2/) | State, lists, effects, timers, API data |
 | 13.1–13.2 | [Week 13.1](./Week%2013.1/) · [Week 13.2](./Week%2013.2/) | Multi-step forms, validation, routing |
 | 14.1–14.2 | [Week 14.1](./Week%2014.1/) · [Week 14.2](./Week%2014.2/) | GitHub API, fetch, Node.js server, grade calculator |
 
